@@ -3,7 +3,7 @@ export const about = {
     role: "Full Stack Engineer",
     about: "I’m Dharan, a college student with a strong passion for coding and technology. I’m currently focused on learning full-stack development and building practical skills. I enjoy creating real-world projects that enhance my problem-solving abilities. I’m continuously exploring new tools and technologies to grow as a developer.",
     email: "dharanesh.rajms@gmail.com",
-    image: "/profile.png",
+    image: "/my-profile.png",
 };
 
 export const seo = {
@@ -39,7 +39,7 @@ export const projects = {
             description:
                 "A sleek workspace that lets you generate UI components using AI, preview them live, and access clean source code instantly.",
             tags: ["React Js", "AI", "Tailwind"],
-            link: "https://zylaaa.netlify.app/",
+            link: "https://zyyla.netlify.app/",
         },
         {
             title: "Typing Test App",
@@ -53,7 +53,7 @@ export const projects = {
             description:
                 "Create, edit, and export visuals effortlessly with a powerful canvas—featuring drawing tools, grid control, and real-time customization.",
             tags: ["React Js", "Canvas"],
-            link: "https://drawcell.netlify.app/",
+            link: "https://drawcell1.netlify.app/",
         },
     ],
     otherProjects: [],
